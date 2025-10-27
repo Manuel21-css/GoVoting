@@ -29,7 +29,6 @@ body{
     box-shadow: 0 0 8px black;
 }
 
-
 .nav img{
   width: 15%;
 }
@@ -83,6 +82,7 @@ ul li a:hover{
   margin-top: 3em;
   margin-bottom: 1em;
   font-size: 24px;
+  color: white;
 }
 .contact-form form {
   width: 43%;
@@ -131,16 +131,16 @@ ul li a:hover{
   width: 100%;
   padding-top: 20px;
   margin-top: 40px;
-  background-color: rgb(240, 234, 234);
+  background-color: black;
 }
 .footer .social {
   text-align: center;
   padding-bottom: 15px;
-  color: black;
+  color: white;
 }
 .footer .social a {
   font-size: 20px;
-  color: black;
+  color: white;
   border: 1px solid #061E45;
   border-radius: 50%;
   width: 40px;
@@ -169,7 +169,7 @@ ul li a:hover{
   text-align: center;
 }
 .footer ul li a {
-  color: black;
+  color: white;
   border-bottom: 3px solid transparent;
   transition: 0.3s ease;
   font-size: 15px;
@@ -186,6 +186,7 @@ ul li a:hover{
 .footer p{
     text-align: center;
     padding-top: 20px;
+    color: white;
 }
 
 @media only screen and (max-width:850px) {
@@ -204,11 +205,6 @@ ul li a:hover{
       margin: 0;
     }
 
-    .ham .fa{
-      display: block;
-      padding-right: 20px;
-      font-size: 20px;
-    }
     .ham .fa.active .bar:nth-child(2){
       opacity: 0;
     }

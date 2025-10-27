@@ -65,6 +65,5 @@ const STORAGE_KEY = 'pollData';
             resetEl.innerHTML = ' <a href = "index.html">Go to home</a>'
             
         }
-
         displayResults();
         setInterval(displayResults, 1000);
